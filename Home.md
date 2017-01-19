@@ -12,5 +12,5 @@ We are greatful to Jasper van Dorp Schuitman for providing support on the unders
 
 **References**
 
-van Dorp Schuitman, J. (2011). "Auditory modelling for assessing room acoustics", Ph.D. Thesis, Delft University of Technology.
+van Dorp Schuitman, J. (2011). "Auditory modelling for assessing room acoustics", Ph.D. Thesis, Delft University of Technology (available [here](http://www.tnw.tudelft.nl/fileadmin/Faculteit/TNW/Over_de_faculteit/Afdelingen/Imaging_Science_and_Technology/Research/Research_Groups/Acoustical_Imaging_and_Sound_Control/Publications/Ph.D._thesis/doc/JaspervanDorpSchuitman_20110915.pdf), last accessed on 19/01/2017)
 
